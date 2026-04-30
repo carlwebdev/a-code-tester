@@ -1,0 +1,61 @@
+/*
+ * Author: Carl Johansson @carlwebdev
+ * Project: cowo-Sass
+ * File: Layout
+ */
+
+
+
+/*
+ * CODE FOR RESPONSIVE STICKY FOOTER
+ * Instructions: class "block" to footer
+ */
+html, body {
+	height: 100%;
+	}
+#page {
+	display: table;
+	height: 100%;
+	width:100%;
+	}
+.block {
+	display: table-row;
+	height: 1px;
+	}
+
+
+body {
+	background-color: var(--c-white); 
+  }
+
+
+#page {
+	
+	}
+
+	header, footer {
+		background-color: var(--c-primary); 
+		}
+	
+		
+.frame { 
+	@include centered;
+	/* max-width:1300px; */
+	max-width:1140px;
+	min-width:320px; 
+
+	/*  @include paddingh($spacing);	*/           
+	padding-inline: $spacing;
+
+  } 			
+	
+	
+	
+@media only screen and (max-width: $bp_m) { 
+
+.frame { 
+	padding-inline: $spacing05;
+  } 
+		
+					
+} // MEDIA-QUERY	

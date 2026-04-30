@@ -1,0 +1,75 @@
+/*
+ * Author: Carl Johansson @carlwebdev
+ * Project: cowo-Sass
+ * File: Sass style
+ */
+
+
+
+/* 
+ * VARIABLES - Colors - 1st level - semantic
+ */
+:root {
+
+--c-white: #fff;
+--c-primary: #3F51B5; // PRIMARY COLOR
+--c-primary-dark: #303F9F; // PRIMARY COLOR
+
+
+--c-accent: #E040FB;
+
+--c-text: #212121;
+--c-text_2: #727272;
+--c-divider: #B6B6B6;
+
+
+/* 
+ * VARIABLES - Font-Size
+ */
+ --fs-xxxl: 48px;
+ --fs-xxl: 34px;
+ --fs-xl: 28px;
+ --fs-l: 20px;
+ --fs-m: 16px;
+ --fs-s: 12px;
+
+
+
+}
+
+
+
+/* var(--c-white): #fff; */  /* white */
+/*
+$c_primary: #3F51B5; // PRIMARY COLOR
+$c_primary_dark: #303F9F; // PRIMARY COLOR
+
+
+$c_accent: #E040FB;
+
+$c_text: #212121;
+$c_text_2: #727272;
+$c_divider: #B6B6B6;
+*/
+
+
+/* 
+ * VARIABLES - Font-Size
+ */
+/*  
+$fs_xxxl: 48px;
+$fs_xxl: 34px;
+$fs_xl: 28px;
+$fs_l: 20px;
+$fs_m: 16px;
+$fs_s: 12px;
+*/
+
+/*
+@mixin transitionButton {
+	-webkit-transition: all 0.4s linear;
+	-moz-transition: all 0.4s linear;
+	-o-transition: all 0.4s linear;
+	transition: all 0.4s linear;
+	}
+*/

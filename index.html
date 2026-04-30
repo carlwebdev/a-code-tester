@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<head>
+<link href='http://fonts.googleapis.com/css?family=Roboto:400,700,300' rel='stylesheet' type='text/css'>
+<link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+<meta charset="UTF-8">
+<title>A Code Tester - cowo-CodeTester - a simple front-end code tester by @carlwebdev</title>
+<meta name="description" content="cowo-Sass is a Sass library built by @carlwebdev."> 
+<meta name="keywords" content="sass library cowowo, scss library, sass mixin library"> 		
+<link rel="shortcut icon" href="assets/favicon/favicon.ico">
+<link rel="stylesheet" href="assets/scss/global.css" > 
+<meta name="viewport" content="width=device-width, initial-scale=1.0, minimum-scale=1.0, user-scalable=yes" />
+<!--<link rel="author" href="http://carljohansson.net/"/> -->
+</head>
+<body>
+<div id="page">
+
+
+  <!-- after comopiling the sass ec, and removiong teh saas savriables, then create acopu of thsi to cal it a metrial design demo .. -->
+	<header>
+ 	 <div class="frame">
+      <div class="inner">
+      
+        <div id="main_logo"><h1>A Code Tester</h1></div>  
+        <div id="slogan"><h2><span>a simple front-end code tester</span> <span>by <a href="https://twitter.com/carlwebdev" target="_blank">@carlwebdev</a></span></h2></div>  
+        
+      </div> <!-- /inner -->
+		</div> <!-- /frame -->      
+  </header>
+
+  <main>
+     <div class="frame">
+        <div class="inner">
+
+
+
+
+
+
+            <div id="w_tool">      
+        
+        
+  
+                <div id="button">
+                    <i class="material-icons">play_arrow</i>
+                </div>
+                     
+                <div id="quadricula"> 
+                    <div class="quadrante">
+                        <div class="quadrante_title">RESULT</div> 
+                        <div class="result">
+                            <div class="result_content"></div>             
+                        </div>                     
+                    </div>                       
+                    <div class="quadrante html"> 
+                        <div class="quadrante_title html">HTML</div> 
+                        <textarea name="codehtml" placeholder="HTML"><div class="demo-container">
+    <h1>Material Design Demo</h1>
+    <div class="card">
+        <div class="card-content">
+            <p>Click the button to see jQuery in action!</p>
+            <button class="demo-button">Click Me</button>
+        </div>
+    </div>
+    <div class="counter">Clicks: <span>0</span></div>
+</div></textarea>
+                    </div> 
+                    <div class="quadrante css">
+                        <div class="quadrante_title css">CSS</div> 
+                        <textarea name="codecss" placeholder="CSS">.demo-container {
+    padding: 24px;
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+.card {
+    background: white;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+    padding: 16px;
+    margin: 16px 0;
+}
+
+.card-content {
+    text-align: center;
+}
+
+.demo-button {
+    background-color: #3F51B5;
+    color: white;
+    border: none;
+    padding: 8px 16px;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 16px;
+    margin: 16px 0;
+    transition: background-color 0.2s;
+}
+
+.demo-button:hover {
+    background-color: #303F9F;
+}
+
+.counter {
+    text-align: center;
+    font-size: 18px;
+    color: #666;
+    margin-top: 16px;
+}</textarea>                      
+                    </div>     
+                    <div class="quadrante jquery">
+                        <div class="quadrante_title jquery">jQuery</div> 
+                        <textarea name="codejquery" placeholder="jQuery">$(document).ready(function() {
+    let clickCount = 0;
+    
+    $('.demo-button').click(function() {
+        clickCount++;
+        $('.counter span').text(clickCount);
+        
+        // Add a nice animation
+        $(this).addClass('clicked');
+        setTimeout(() => {
+            $(this).removeClass('clicked');
+        }, 200);
+    });
+});</textarea>
+                    </div>                 
+                </div>        
+        
+                <div class="style"></div>       
+                <div class="script"></div> 
+        
+        
+        
+        
+        
+            </div> <!-- /w_tool --> 
+            
+            
+            
+            
+      
+      
+      
+        </div> <!-- /inner -->
+      </div> <!-- /frame -->  
+    </main>
+    
+
+
+
+
+
+    <footer class="block">
+     	<div class="frame">
+        <div class="inner">
+
+          <div class="footerContent">
+            Made in Barcelona<br>
+            <span>by</span> <a href="http://cowowo.cat" target="_blank"><img src="assets/img/logos/logo_cowowo.png"></a>
+          </div>
+        
+        </div> <!-- /inner -->
+      </div> <!-- /frame -->    
+    </footer>
+
+
+
+
+</div> <!-- /page -->
+<script src="http://ajax.googleapis.com/ajax/libs/jquery/1.8.2/jquery.min.js"></script>
+
+<script>
+$(document).ready(function(){
+    $('#button').click(function() {
+		$('.result_content').hide()
+    	var toAdd = $('textarea[name=codehtml]').val();
+    	$('.result').append('<div class="result_content">' + toAdd + '</div>');
+		
+    	var toAdd2 = $('textarea[name=codecss]').val();
+    	$('.style').append('<style>' + toAdd2 + '</style>');
+		
+    	var toAdd3 = $('textarea[name=codejquery]').val();
+    	$('.script').append('' + toAdd3 + '');
+						
+    });
+});
+</script>
+
+</body>
+</html>

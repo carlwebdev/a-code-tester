@@ -1,0 +1,491 @@
+/*
+ * Author: Carl Johansson @carlwebdev
+ * Project: cowo-Sass
+ * File: GLOBAL
+ */
+/* COMPASS */
+/*
+@import "compass/css3";
+*/
+/* BASE */
+/*
+ * Author: Carl Johansson @carlwebdev
+ * Project: cowo-Sass
+ * File: Reset
+ */
+/* BOX MODEL */
+/*
+* {
+	@include box-sizing(border-box);
+	}
+*/
+* {
+  box-sizing: border-box;
+}
+
+html, body,
+div, span,
+h1, h2, h3, h4, h5, h6,
+p,
+pre, code,
+img,
+dl, dt, dd,
+ol, ul, li,
+img {
+  margin: 0;
+  padding: 0;
+  border: 0;
+  outline: 0;
+  font-size: 100%; /* for headings, works */
+  font-weight: normal; /* for headings, works */
+}
+
+ol, ul {
+  list-style: none;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+}
+
+a,
+a:visited,
+a:hover {
+  text-decoration: none;
+}
+
+/*
+ * Author: Carl Johansson @carlwebdev
+ * Project: cowo-Sass
+ * File: Sass style
+ */
+/* 
+ * VARIABLES - Colors - 1st level - semantic
+ */
+:root {
+  --c-white: #fff;
+  --c-primary: #3F51B5;
+  --c-primary-dark: #303F9F;
+  --c-accent: #E040FB;
+  --c-text: #212121;
+  --c-text_2: #727272;
+  --c-divider: #B6B6B6;
+  /* 
+   * VARIABLES - Font-Size
+   */
+  --fs-xxxl: 48px;
+  --fs-xxl: 34px;
+  --fs-xl: 28px;
+  --fs-l: 20px;
+  --fs-m: 16px;
+  --fs-s: 12px;
+}
+
+/* var(--c-white): #fff; */ /* white */
+/*
+$c_primary: #3F51B5; // PRIMARY COLOR
+$c_primary_dark: #303F9F; // PRIMARY COLOR
+
+
+$c_accent: #E040FB;
+
+$c_text: #212121;
+$c_text_2: #727272;
+$c_divider: #B6B6B6;
+*/
+/* 
+ * VARIABLES - Font-Size
+ */
+/*  
+$fs_xxxl: 48px;
+$fs_xxl: 34px;
+$fs_xl: 28px;
+$fs_l: 20px;
+$fs_m: 16px;
+$fs_s: 12px;
+*/
+/*
+@mixin transitionButton {
+	-webkit-transition: all 0.4s linear;
+	-moz-transition: all 0.4s linear;
+	-o-transition: all 0.4s linear;
+	transition: all 0.4s linear;
+	}
+*/
+/*
+ * Author: Carl Johansson @carlwebdev
+ * Project: cowo-Sass
+ * File: Sass layout
+ */
+/* 
+ * VARIABLES - Break-points
+ */
+/* 
+ * VARIABLES - Spacing
+ */
+/* SPACINGS */
+/*
+@mixin spacing($anyth)  {
+	margin-bottom: $baseSpacing x $anyth;
+	}
+*/
+/* 
+ * MIXINS - LAYOUT - Responsive
+ */
+/* START - CLEARFIX */ /* apply clearfix to parent */
+.clearfix:after {
+  visibility: hidden;
+  display: block;
+  font-size: 0;
+  content: " ";
+  clear: both;
+  height: 0;
+}
+
+* html .clearfix {
+  zoom: 1;
+} /* IE6 */
+*:first-child + html .clearfix {
+  zoom: 1;
+} /* IE7 */
+/*/END - CLEARFIX */
+/*
+ * Author: Carl Johansson @carlwebdev
+ * Project: cowo-Sass
+ * File: Typography
+ */
+/* 
+ * SASS - VARIABLES - FONTS - "IMPORT" GOOGLE FONTS
+ */
+::-webkit-input-placeholder {
+  font-family: "Roboto", Arial, sans-serif;
+  font-weight: 300;
+  font-style: italic;
+}
+
+::-moz-placeholder {
+  font-family: "Roboto", Arial, sans-serif;
+  font-weight: 300;
+  font-style: italic;
+}
+
+:-ms-input-placeholder {
+  font-family: "Roboto", Arial, sans-serif;
+  font-weight: 300;
+  font-style: italic;
+}
+
+input:-moz-placeholder {
+  font-family: "Roboto", Arial, sans-serif;
+  font-weight: 300;
+  font-style: italic;
+}
+
+/*  TEXT: FONTS (font-face declarations) ======================== */
+html, body {
+  font-family: "Roboto", Arial, sans-serif;
+  font-weight: 400;
+}
+
+a,
+a:visited,
+a:hover {
+  color: #000;
+}
+
+p {
+  margin-bottom: 24px;
+}
+
+h1, h2 {
+  font-weight: normal;
+  font-weight: 300;
+}
+
+/*
+ * Author: Carl Johansson @carlwebdev
+ * Project: cowo-Sass
+ * File: Layout
+ */
+/*
+ * CODE FOR RESPONSIVE STICKY FOOTER
+ * Instructions: class "block" to footer
+ */
+html, body {
+  height: 100%;
+}
+
+#page {
+  display: table;
+  height: 100%;
+  width: 100%;
+}
+
+.block {
+  display: table-row;
+  height: 1px;
+}
+
+body {
+  background-color: var(--c-white);
+}
+
+header, footer {
+  background-color: var(--c-primary);
+}
+
+.frame {
+  margin-left: auto;
+  margin-right: auto;
+  /* max-width:1300px; */
+  max-width: 1140px;
+  min-width: 320px;
+  /*  @include paddingh($spacing);	*/
+  padding-inline: 24px;
+}
+
+@media only screen and (max-width: 800px) {
+  .frame {
+    padding-inline: 12px;
+  }
+}
+/* COMPONENTS */
+/*
+ * Author: Carl Johansson @carlwebdev
+ * Project: cowo-Sass
+ * File: Header
+ */
+header {
+  border-top: 24px solid var(--c-primary-dark); /* implement THIS N OTHER REPOS TOO */
+}
+header .inner {
+  padding: 6px;
+  padding-top: 12px;
+  padding-bottom: 12px;
+  overflow: hidden;
+  position: relative;
+}
+
+#main_logo {
+  float: left;
+  font-size: var(--fs-xxl);
+  color: var(--c-white);
+  /*  @include f_roboto_light;		 */
+}
+
+#slogan {
+  position: absolute;
+  bottom: 12px;
+  right: 6px;
+  font-size: var(--fs-l);
+  color: var(--c-white);
+}
+#slogan a {
+  color: inherit;
+}
+#slogan a:hover {
+  color: var(--c-accent);
+}
+
+@media only screen and (max-width: 800px) {
+  #main_logo {
+    float: none;
+    text-align: center;
+  }
+  #slogan {
+    position: relative;
+    text-align: center;
+    bottom: 3px;
+  }
+}
+@media only screen and (max-width: 599px) {
+  #slogan span {
+    display: block;
+  }
+}
+/*
+ * Author: Carl Johansson @carlwebdev
+ * Project: cowo-Sass
+ * File: Footer
+ */
+footer {
+  overflow: hidden;
+}
+footer .inner {
+  overflow: hidden;
+  padding: 12px;
+  text-align: center;
+  color: var(--c-white);
+}
+
+.footerContent {
+  font-size: var(--fs-l);
+}
+.footerContent span {
+  font-size: var(--fs-m);
+}
+.footerContent img {
+  width: 86px;
+  vertical-align: middle;
+}
+
+/*
+ * Author: Carl Johansson @carlwebdev
+ * Project: cowo-Sass
+ * File: Content
+ */
+main {
+  padding-top: 48px;
+  padding-bottom: 48px;
+}
+/* CSS Document */
+/*  TOOLS - A SIMPLE CODE TESTER ======================================================================== */
+#button {
+  position: fixed;
+  bottom: 24px;
+  right: 24px;
+  width: 56px;
+  height: 56px;
+  background-color: var(--c-primary);
+  color: white;
+  border: none;
+  border-radius: 50%;
+  cursor: pointer;
+  font-size: 24px;
+  font-weight: 500;
+  box-shadow: var(--shadow-2);
+  transition: all 0.2s cubic-bezier(0.4, 0, 0.2, 1);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 100;
+}
+#button:hover {
+  background-color: var(--c-primary-dark);
+  box-shadow: var(--shadow-3);
+  transform: translateY(-2px);
+}
+#button:active {
+  transform: translateY(0);
+  box-shadow: var(--shadow-1);
+}
+
+#quadricula {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+  padding: 24px 0;
+}
+#quadricula .quadrante {
+  background-color: var(--c-surface);
+  border-radius: 8px;
+  box-shadow: var(--shadow-1);
+  overflow: hidden;
+  transition: all 0.2s cubic-bezier(0.4, 0, 0.2, 1);
+}
+#quadricula .quadrante:hover {
+  box-shadow: var(--shadow-2);
+}
+#quadricula .quadrante:nth-of-type(1) {
+  grid-column: 1/-1;
+}
+
+.quadrante_title {
+  background-color: var(--c-primary);
+  color: white;
+  padding: 16px 24px;
+  font-size: 1.25rem;
+  font-weight: 500;
+  letter-spacing: 0.15px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.quadrante_title::before {
+  content: "";
+  display: inline-block;
+  width: 24px;
+  height: 24px;
+  background-color: currentColor;
+  -webkit-mask-size: contain;
+          mask-size: contain;
+  -webkit-mask-position: center;
+          mask-position: center;
+  -webkit-mask-repeat: no-repeat;
+          mask-repeat: no-repeat;
+}
+.quadrante_title.html::before {
+  -webkit-mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 512 512'%3E%3Cpath d='M108.4 0h23v22.8h21.2V0h23v69h-23V46h-21v23h-23.2M206 23h-20.3V0h63.7v23H229v46h-23M259.5 0h24.1l14.8 24.3L313.2 0h24.1v69h-23V34.8l-16.1 24.8l-16.1-24.8v34.2h-22.6M348.7 0h23v46.2h32.6V69h-55.6'/%3E%3Cpath d='M107.6 471l-33-370.4h362.8l-33 370.2L255.7 512'/%3E%3Cpath d='M256 480.5V131H404.3L376 447'/%3E%3Cpath d='M142 176.3h114v45.4h-64.2l4.2 46.5h60v45.3h-109.9M208.6 309.6h50.2l3.2 36.3 50.8 13.6v47.4l-93.2-26'/%3E%3Cpath d='M256 176.3v45.4h-64.2l4.2 46.5h60v45.3h-109.9l-4.1-45.4h56.1l-2.3-25.5h-53.8l-4.1-46.5h114'/%3E%3C/svg%3E");
+          mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 512 512'%3E%3Cpath d='M108.4 0h23v22.8h21.2V0h23v69h-23V46h-21v23h-23.2M206 23h-20.3V0h63.7v23H229v46h-23M259.5 0h24.1l14.8 24.3L313.2 0h24.1v69h-23V34.8l-16.1 24.8l-16.1-24.8v34.2h-22.6M348.7 0h23v46.2h32.6V69h-55.6'/%3E%3Cpath d='M107.6 471l-33-370.4h362.8l-33 370.2L255.7 512'/%3E%3Cpath d='M256 480.5V131H404.3L376 447'/%3E%3Cpath d='M142 176.3h114v45.4h-64.2l4.2 46.5h60v45.3h-109.9M208.6 309.6h50.2l3.2 36.3 50.8 13.6v47.4l-93.2-26'/%3E%3Cpath d='M256 176.3v45.4h-64.2l4.2 46.5h60v45.3h-109.9l-4.1-45.4h56.1l-2.3-25.5h-53.8l-4.1-46.5h114'/%3E%3C/svg%3E");
+}
+.quadrante_title.css::before {
+  -webkit-mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 512 512'%3E%3Cpath d='M71 460L30 0h451l-41 460-184 52'/%3E%3Cpath d='M256 37V472l149-41 35-394'/%3E%3Cpath d='M256 208h-75l-5-58h80V94h-120l2 24 22 252h116v-54h-64l-4-48h68v-54h-68l-4-48h68v-54z'/%3E%3Cpath d='M256 208v54h68l4-48h-72v-54h120l-2-24-22-252H256v54h80l5 58h-85v54h64l4 48h-68v54z'/%3E%3C/svg%3E");
+          mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 512 512'%3E%3Cpath d='M71 460L30 0h451l-41 460-184 52'/%3E%3Cpath d='M256 37V472l149-41 35-394'/%3E%3Cpath d='M256 208h-75l-5-58h80V94h-120l2 24 22 252h116v-54h-64l-4-48h68v-54h-68l-4-48h68v-54z'/%3E%3Cpath d='M256 208v54h68l4-48h-72v-54h120l-2-24-22-252H256v54h80l5 58h-85v54h64l4 48h-68v54z'/%3E%3C/svg%3E");
+}
+.quadrante_title.jquery::before {
+  -webkit-mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 512 512'%3E%3Cpath d='M256 0C114.6 0 0 114.6 0 256s114.6 256 256 256 256-114.6 256-256S397.4 0 256 0zm0 448c-105.9 0-192-86.1-192-192S150.1 64 256 64s192 86.1 192 192-86.1 192-192 192z'/%3E%3Cpath d='M256 128c-70.7 0-128 57.3-128 128s57.3 128 128 128 128-57.3 128-128-57.3-128-128-128zm0 224c-52.9 0-96-43.1-96-96s43.1-96 96-96 96 43.1 96 96-43.1 96-96 96z'/%3E%3Cpath d='M256 192c-35.3 0-64 28.7-64 64s28.7 64 64 64 64-28.7 64-64-28.7-64-64-64zm0 96c-17.6 0-32-14.4-32-32s14.4-32 32-32 32 14.4 32 32-14.4 32-32 32z'/%3E%3C/svg%3E");
+          mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 512 512'%3E%3Cpath d='M256 0C114.6 0 0 114.6 0 256s114.6 256 256 256 256-114.6 256-256S397.4 0 256 0zm0 448c-105.9 0-192-86.1-192-192S150.1 64 256 64s192 86.1 192 192-86.1 192-192 192z'/%3E%3Cpath d='M256 128c-70.7 0-128 57.3-128 128s57.3 128 128 128 128-57.3 128-128-57.3-128-128-128zm0 224c-52.9 0-96-43.1-96-96s43.1-96 96-96 96 43.1 96 96-43.1 96-96 96z'/%3E%3Cpath d='M256 192c-35.3 0-64 28.7-64 64s28.7 64 64 64 64-28.7 64-64-28.7-64-64-64zm0 96c-17.6 0-32-14.4-32-32s14.4-32 32-32 32 14.4 32 32-14.4 32-32 32z'/%3E%3C/svg%3E");
+}
+
+.result {
+  height: 300px;
+  padding: 16px;
+  background-color: var(--c-surface);
+  border-radius: 0 0 8px 8px;
+  border: 1px solid var(--c-divider);
+  transition: border-color 0.2s cubic-bezier(0.4, 0, 0.2, 1);
+}
+.result .result_content {
+  height: 100%;
+  overflow: auto;
+}
+
+#quadricula textarea {
+  width: 100%;
+  height: 300px;
+  resize: none;
+  overflow: auto;
+  vertical-align: top;
+  margin-bottom: 0;
+  border: 1px solid var(--c-divider);
+  padding: 16px;
+  font-family: "Roboto Mono", monospace;
+  font-size: 0.875rem;
+  line-height: 1.5;
+  border-radius: 0 0 8px 8px;
+  background-color: var(--c-surface);
+  color: var(--c-text);
+  transition: border-color 0.2s cubic-bezier(0.4, 0, 0.2, 1);
+}
+#quadricula textarea:focus {
+  outline: none;
+  border-color: var(--c-primary);
+  box-shadow: inset 0 0 0 1px var(--c-primary);
+}
+#quadricula textarea::-moz-placeholder {
+  color: var(--c-text-secondary);
+  opacity: 0.5;
+}
+#quadricula textarea::placeholder {
+  color: var(--c-text-secondary);
+  opacity: 0.5;
+}
+
+@media only screen and (max-width: 800px) {
+  #quadricula {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 16px;
+    padding: 16px 0;
+  }
+  #quadricula .quadrante:nth-of-type(1) {
+    grid-column: 1/-1;
+  }
+}
+@media only screen and (max-width: 599px) {
+  #quadricula {
+    grid-template-columns: 1fr;
+    gap: 12px;
+    padding: 12px 0;
+  }
+}/*# sourceMappingURL=global.css.map */
